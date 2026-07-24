@@ -1,0 +1,54 @@
+2026-07-18 01:01:51,025 - agent - INFO - agent_tools.py:56 - Tool get_weather called with: 上海
+2026-07-18 01:01:51,309 - agent - INFO - agent_tools.py:119 - Tool get_user_location called with: 自动获取
+2026-07-18 01:01:51,437 - agent - INFO - agent_tools.py:119 - Tool get_user_location called with: 自动获取
+2026-07-18 01:02:28,379 - agent - INFO - agent_tools.py:56 - Tool get_weather called with: 上海
+2026-07-18 01:02:28,665 - agent - INFO - agent_tools.py:119 - Tool get_user_location called with: 自动获取
+2026-07-18 01:02:48,292 - agent - INFO - agent_tools.py:56 - Tool get_weather called with: 江苏省常州市
+2026-07-18 01:02:48,507 - agent - INFO - agent_tools.py:119 - Tool get_user_location called with: 自动获取
+2026-07-18 01:03:59,718 - agent - INFO - agent_tools.py:119 - Tool get_user_location called with: 自动获取
+2026-07-18 01:03:59,940 - agent - INFO - agent_tools.py:56 - Tool get_weather called with: 常州市
+2026-07-18 01:04:00,144 - agent - INFO - agent_tools.py:119 - Tool get_user_location called with: 自动获取
+2026-07-18 01:27:20,807 - agent - INFO - agent_tools.py:196 - Tool fetch_external_data called
+2026-07-18 01:27:20,808 - agent - INFO - agent_tools.py:227 - fetch_external_data loaded 10 users
+2026-07-18 01:27:20,810 - agent - INFO - agent_tools.py:256 - Tool query_user_record called with user_id=1001, month=2025-01
+2026-07-18 01:27:20,811 - agent - INFO - agent_tools.py:196 - Tool fetch_external_data called
+2026-07-18 01:27:20,811 - agent - INFO - agent_tools.py:227 - fetch_external_data loaded 10 users
+2026-07-18 01:27:20,812 - agent - INFO - agent_tools.py:282 - query_user_record found record for user 1001 at 2025-01
+2026-07-18 01:27:20,813 - agent - INFO - agent_tools.py:256 - Tool query_user_record called with user_id=1010, month=2025-12
+2026-07-18 01:27:20,813 - agent - INFO - agent_tools.py:196 - Tool fetch_external_data called
+2026-07-18 01:27:20,814 - agent - INFO - agent_tools.py:227 - fetch_external_data loaded 10 users
+2026-07-18 01:27:20,814 - agent - INFO - agent_tools.py:282 - query_user_record found record for user 1010 at 2025-12
+2026-07-18 01:27:20,814 - agent - INFO - agent_tools.py:256 - Tool query_user_record called with user_id=9999, month=2025-01
+2026-07-18 01:27:20,814 - agent - INFO - agent_tools.py:196 - Tool fetch_external_data called
+2026-07-18 01:27:20,816 - agent - INFO - agent_tools.py:227 - fetch_external_data loaded 10 users
+2026-07-18 01:27:20,816 - agent - WARNING - agent_tools.py:288 - query_user_record no record found for user 9999 at 2025-01
+2026-07-18 01:27:20,817 - agent - INFO - agent_tools.py:256 - Tool query_user_record called with user_id=1001, month=2025-13
+2026-07-18 01:27:20,817 - agent - INFO - agent_tools.py:196 - Tool fetch_external_data called
+2026-07-18 01:27:20,818 - agent - INFO - agent_tools.py:227 - fetch_external_data loaded 10 users
+2026-07-18 01:27:20,818 - agent - WARNING - agent_tools.py:288 - query_user_record no record found for user 1001 at 2025-13
+2026-07-18 23:29:43,397 - agent - INFO - react_agent.py:76 - ReactAgent initialized successfully
+2026-07-18 23:29:43,405 - agent - INFO - middleware.py:56 - [log_before_model]即将调用模型，带有1条消息。
+2026-07-18 23:29:43,405 - agent - INFO - middleware.py:57 - [log_before_model]messages类型：<class 'list'>
+2026-07-18 23:29:43,405 - agent - INFO - middleware.py:61 - [log_before_model]消息1类型：HumanMessage
+2026-07-18 23:29:43,406 - agent - DEBUG - middleware.py:64 - [log_before_model]消息1内容：北京今天天气怎么样？
+2026-07-18 23:33:01,309 - agent - INFO - react_agent.py:76 - ReactAgent initialized successfully
+2026-07-18 23:33:01,314 - agent - INFO - middleware.py:57 - [log_before_model]即将调用模型，带有1条消息。
+2026-07-18 23:33:01,315 - agent - INFO - middleware.py:58 - [log_before_model]messages类型：<class 'list'>
+2026-07-18 23:33:01,316 - agent - INFO - middleware.py:62 - [log_before_model]消息1类型：HumanMessage
+2026-07-18 23:33:01,316 - agent - DEBUG - middleware.py:65 - [log_before_model]消息1内容：北京今天天气怎么样？
+2026-07-18 23:40:27,136 - agent - INFO - react_agent.py:76 - ReactAgent initialized successfully
+2026-07-18 23:40:27,142 - agent - INFO - middleware.py:47 - [log_before_model]即将调用模型，带有1条消息。
+2026-07-18 23:40:27,142 - agent - INFO - middleware.py:48 - [log_before_model]messages类型：<class 'list'>
+2026-07-18 23:40:27,143 - agent - INFO - middleware.py:52 - [log_before_model]消息1类型：HumanMessage
+2026-07-18 23:40:27,143 - agent - DEBUG - middleware.py:55 - [log_before_model]消息1内容：北京今天天气怎么样？
+2026-07-18 23:41:50,834 - agent - INFO - react_agent.py:76 - ReactAgent initialized successfully
+2026-07-18 23:41:50,839 - agent - INFO - middleware.py:50 - [log_before_model]即将调用模型，带有0条消息。
+2026-07-18 23:41:50,839 - agent - INFO - middleware.py:51 - [log_before_model]messages类型：<class 'list'>
+2026-07-18 23:41:50,840 - agent - INFO - middleware.py:75 - [report_prompt_switch]使用系统提示词
+2026-07-18 23:41:53,116 - agent - INFO - middleware.py:26 - [tool monitor]执行工具：unknown
+2026-07-18 23:41:53,117 - agent - INFO - middleware.py:27 - [tool monitor]传入参数：{}
+2026-07-18 23:41:53,118 - agent - INFO - agent_tools.py:56 - Tool get_weather called with: 北京
+2026-07-18 23:41:53,348 - agent - INFO - middleware.py:32 - [tool monitor]工具unknown调用成功
+2026-07-18 23:41:53,350 - agent - INFO - middleware.py:50 - [log_before_model]即将调用模型，带有0条消息。
+2026-07-18 23:41:53,350 - agent - INFO - middleware.py:51 - [log_before_model]messages类型：<class 'list'>
+2026-07-18 23:41:53,351 - agent - INFO - middleware.py:75 - [report_prompt_switch]使用系统提示词

@@ -1,0 +1,12 @@
+persist_directory: chroma_db
+collection_name: agent
+embedding_function:
+  model_name: all-MiniLM-L6-v2
+k: 3
+data_path: data
+md5_hex_store: md5.txt
+allow_knowdge_file_type: ["txt",["pdf"]]
+
+chunk_size: 200
+chunk_overlap: 20
+separators: ["\n\n", "\n", ".", "!", "?", "。", "？", " ", ""]

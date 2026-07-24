@@ -1,0 +1,156 @@
+2026-07-22 19:38:53,469 - agent - INFO - react_agent.py:73 - ReactAgent initialized successfully
+2026-07-22 19:39:28,401 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-07-22 19:39:28,403 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 在我当前所在位置的天气下，机器人如何保养
+2026-07-22 19:39:31,018 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_user_location
+2026-07-22 19:39:31,019 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-07-22 19:39:31,022 - agent - INFO - agent_tools.py:118 - Tool get_user_location called with: 自动获取
+2026-07-22 19:39:31,198 - agent - INFO - middleware.py:24 - [tool monitor]工具get_user_location调用成功
+2026-07-22 19:39:31,200 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-07-22 19:39:31,202 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 未获取到城市信息
+2026-07-22 19:40:06,378 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-07-22 19:40:06,378 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 北京
+2026-07-22 19:40:08,367 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_weather
+2026-07-22 19:40:08,368 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'city': '北京'}
+2026-07-22 19:40:08,369 - agent - INFO - agent_tools.py:55 - Tool get_weather called with: 北京
+2026-07-22 19:40:08,601 - agent - INFO - middleware.py:24 - [tool monitor]工具get_weather调用成功
+2026-07-22 19:40:08,603 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有5条消息。
+2026-07-22 19:40:08,603 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 北京市今日天气：雷阵雨，白天温度 27°C，夜间温度 22°C，风向 西南，风力 1-3级
+2026-07-22 19:40:11,340 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：query_knowledge_base
+2026-07-22 19:40:11,342 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '雷阵雨潮湿天气 扫地机器人 保养维护'}
+2026-07-22 19:40:11,344 - agent - INFO - agent_tools.py:35 - Tool query_knowledge_base called with: 雷阵雨潮湿天气 扫地机器人 保养维护...
+2026-07-22 19:40:11,345 - agent - INFO - rag_service.py:56 - RAG query: 雷阵雨潮湿天气 扫地机器人 保养维护...
+2026-07-22 19:40:15,392 - agent - INFO - rag_service.py:59 - RAG response generated successfully
+2026-07-22 19:40:15,395 - agent - INFO - middleware.py:24 - [tool monitor]工具query_knowledge_base调用成功
+2026-07-22 19:40:15,398 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有7条消息。
+2026-07-22 19:40:15,398 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 雷阵雨潮湿天气下，扫地机器人使用后应及时用干软布擦拭机身外壳和底部，去除水渍，防止污渍硬化或积水影响；避免在卫生间等有积水区域拖地；若环境湿滑或地面有泥沙，清扫后需立即清理轮组和底部，防止配件磨损或灰尘结块。
+2026-07-22 19:42:10,013 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有5条消息。
+2026-07-22 19:42:10,014 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 深圳的天气如何
+2026-07-22 19:42:11,632 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_weather
+2026-07-22 19:42:11,633 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'city': '深圳'}
+2026-07-22 19:42:11,634 - agent - INFO - agent_tools.py:55 - Tool get_weather called with: 深圳
+2026-07-22 19:42:11,865 - agent - INFO - middleware.py:24 - [tool monitor]工具get_weather调用成功
+2026-07-22 19:42:11,868 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有7条消息。
+2026-07-22 19:42:11,869 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 深圳市今日天气：雷阵雨，白天温度 32°C，夜间温度 27°C，风向 北，风力 1-3级
+2026-07-22 19:43:19,207 - agent - INFO - react_agent.py:73 - ReactAgent initialized successfully
+2026-07-22 19:43:57,858 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-07-22 19:43:57,859 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 在上海的天气情况下，机器人该如何保养
+2026-07-22 19:44:01,370 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_weather
+2026-07-22 19:44:01,371 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'city': '上海'}
+2026-07-22 19:44:01,374 - agent - INFO - agent_tools.py:55 - Tool get_weather called with: 上海
+2026-07-22 19:44:01,589 - agent - INFO - middleware.py:24 - [tool monitor]工具get_weather调用成功
+2026-07-22 19:44:01,591 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-07-22 19:44:01,593 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 上海市今日天气：小雨，白天温度 34°C，夜间温度 27°C，风向 南，风力 1-3级
+2026-07-22 19:44:05,584 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：query_knowledge_base
+2026-07-22 19:44:05,585 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '高温高湿环境下扫地机器人保养'}
+2026-07-22 19:44:05,587 - agent - INFO - agent_tools.py:35 - Tool query_knowledge_base called with: 高温高湿环境下扫地机器人保养...
+2026-07-22 19:44:05,587 - agent - INFO - rag_service.py:56 - RAG query: 高温高湿环境下扫地机器人保养...
+2026-07-22 19:44:08,375 - agent - INFO - rag_service.py:59 - RAG response generated successfully
+2026-07-22 19:44:08,377 - agent - INFO - middleware.py:24 - [tool monitor]工具query_knowledge_base调用成功
+2026-07-22 19:44:08,379 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有5条消息。
+2026-07-22 19:44:08,380 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 高温高湿环境下，扫地机器人使用后应及时用干软布擦拭机身外壳，去除水渍，防止污渍附着硬化；清理防撞条缝隙中的毛发和线头，避免卡顿；若涉及拖地功能，应避免在卫生间等积水区域使用，拖地后立即清理拖布和水箱，并确保机身底部无水渍残留。
+2026-07-22 19:44:48,593 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-07-22 19:44:48,594 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 帮我生成我的使用报告
+2026-07-22 19:44:52,663 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_user_id
+2026-07-22 19:44:52,664 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-07-22 19:44:52,666 - agent - INFO - agent_tools.py:165 - Tool get_user_id called, returned: 1007
+2026-07-22 19:44:52,667 - agent - INFO - middleware.py:24 - [tool monitor]工具get_user_id调用成功
+2026-07-22 19:44:52,669 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有5条消息。
+2026-07-22 19:44:52,670 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 1007
+2026-07-22 19:44:55,381 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_current_month
+2026-07-22 19:44:55,382 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-07-22 19:44:55,383 - agent - INFO - agent_tools.py:180 - Tool get_current_month called, returned: 2025-04
+2026-07-22 19:44:55,385 - agent - INFO - middleware.py:24 - [tool monitor]工具get_current_month调用成功
+2026-07-22 19:44:55,386 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有7条消息。
+2026-07-22 19:44:55,387 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 2025-04
+2026-07-22 19:44:58,199 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：fill_context_for_report
+2026-07-22 19:44:58,201 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-07-22 19:44:58,203 - agent - INFO - middleware.py:24 - [tool monitor]工具fill_context_for_report调用成功
+2026-07-22 19:44:58,206 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有9条消息。
+2026-07-22 19:44:58,206 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | fill_context_for_report已调用
+2026-07-22 19:45:01,485 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：query_user_record
+2026-07-22 19:45:01,486 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'user_id': '1007', 'month': '2025-04'}
+2026-07-22 19:45:01,488 - agent - INFO - agent_tools.py:261 - Tool query_user_record called with user_id=1007, month=2025-04
+2026-07-22 19:45:01,496 - agent - INFO - agent_tools.py:287 - query_user_record found record for user 1007 at 2025-04
+2026-07-22 19:45:01,496 - agent - INFO - middleware.py:24 - [tool monitor]工具query_user_record调用成功
+2026-07-22 19:45:01,499 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有11条消息。
+2026-07-22 19:45:01,500 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 用户ID: 1007
+特征: 55㎡一居 | 独居 | 复合地板
+清洁效率: 覆盖率:93%\n日均清扫:38㎡\n沿边清扫无死角
+耗材: 滤网寿命:剩余65天\n尘盒清理:每5天
+对比: 清洁效率优于80%小户型用户
+时间: 2025-04
+2026-07-22 19:45:03,149 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：query_knowledge_base
+2026-07-22 19:45:03,150 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '小户型复合地板扫地机器人保养建议'}
+2026-07-22 19:45:03,151 - agent - INFO - agent_tools.py:35 - Tool query_knowledge_base called with: 小户型复合地板扫地机器人保养建议...
+2026-07-22 19:45:03,152 - agent - INFO - rag_service.py:56 - RAG query: 小户型复合地板扫地机器人保养建议...
+2026-07-22 19:45:07,430 - agent - INFO - rag_service.py:59 - RAG response generated successfully
+2026-07-22 19:45:07,432 - agent - INFO - middleware.py:24 - [tool monitor]工具query_knowledge_base调用成功
+2026-07-22 19:45:07,433 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有13条消息。
+2026-07-22 19:45:07,434 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 小户型复合地板使用扫地机器人时，建议每日使用后用干软布擦拭机身外壳，及时清理防撞条缝隙的毛发和线头；每次清扫后检查边刷是否卡顿并清理主刷、尘盒；每周检查充电座电源适配器是否正常；若为扫拖一体机型，每月需检查拖地模组接口是否清洁、连接顺畅；日常使用后将清扫模式调至“待机”以减少电量消耗。
+2026-07-22 19:47:55,901 - agent - INFO - react_agent.py:73 - ReactAgent initialized successfully
+2026-07-22 19:48:38,294 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-07-22 19:48:38,295 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 若我的所在城市是深圳，该如何保养扫地机器人
+2026-07-22 19:48:40,337 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：query_knowledge_base
+2026-07-22 19:48:40,338 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '深圳 潮湿环境 扫地机器人 保养'}
+2026-07-22 19:48:40,340 - agent - INFO - agent_tools.py:35 - Tool query_knowledge_base called with: 深圳 潮湿环境 扫地机器人 保养...
+2026-07-22 19:48:40,341 - agent - INFO - rag_service.py:56 - RAG query: 深圳 潮湿环境 扫地机器人 保养...
+2026-07-22 19:48:42,312 - agent - INFO - rag_service.py:59 - RAG response generated successfully
+2026-07-22 19:48:42,314 - agent - INFO - middleware.py:24 - [tool monitor]工具query_knowledge_base调用成功
+2026-07-22 19:48:42,316 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-07-22 19:48:42,317 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 在南方回南天或潮湿环境中，应减少扫地机器人的拖地频次，优先使用干拖模式；每次使用后需将机身和耗材晾干，并每周对机器人进行除湿处理。
+2026-07-22 20:33:16,407 - agent - INFO - react_agent.py:73 - ReactAgent initialized successfully
+2026-07-22 20:33:25,369 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-07-22 20:33:25,371 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 深圳的天气如何
+2026-07-22 20:33:27,907 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_weather
+2026-07-22 20:33:27,908 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'city': '深圳'}
+2026-07-22 20:33:27,910 - agent - INFO - agent_tools.py:55 - Tool get_weather called with: 深圳
+2026-07-22 20:33:28,128 - agent - INFO - middleware.py:24 - [tool monitor]工具get_weather调用成功
+2026-07-22 20:33:28,130 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-07-22 20:33:28,131 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 深圳市今日天气：雷阵雨，白天温度 32°C，夜间温度 27°C，风向 北，风力 1-3级
+2026-07-22 20:49:30,309 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-07-22 20:49:30,310 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 生成我的使用报告
+2026-07-22 20:49:33,818 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_user_id
+2026-07-22 20:49:33,819 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-07-22 20:49:33,821 - agent - INFO - agent_tools.py:165 - Tool get_user_id called, returned: 1008
+2026-07-22 20:49:33,821 - agent - INFO - middleware.py:24 - [tool monitor]工具get_user_id调用成功
+2026-07-22 20:49:33,823 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有5条消息。
+2026-07-22 20:49:33,824 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 1008
+2026-07-22 20:49:35,851 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_current_month
+2026-07-22 20:49:35,853 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-07-22 20:49:35,854 - agent - INFO - agent_tools.py:180 - Tool get_current_month called, returned: 2025-07
+2026-07-22 20:49:35,855 - agent - INFO - middleware.py:24 - [tool monitor]工具get_current_month调用成功
+2026-07-22 20:49:35,856 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有7条消息。
+2026-07-22 20:49:35,857 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 2025-07
+2026-07-22 20:49:38,038 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：fill_context_for_report
+2026-07-22 20:49:38,038 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-07-22 20:49:38,040 - agent - INFO - middleware.py:24 - [tool monitor]工具fill_context_for_report调用成功
+2026-07-22 20:49:38,042 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有9条消息。
+2026-07-22 20:49:38,043 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | fill_context_for_report已调用
+2026-07-22 20:49:41,292 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：query_user_record
+2026-07-22 20:49:41,293 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'user_id': '1008', 'month': '2025-07'}
+2026-07-22 20:49:41,295 - agent - INFO - agent_tools.py:261 - Tool query_user_record called with user_id=1008, month=2025-07
+2026-07-22 20:49:41,299 - agent - INFO - agent_tools.py:287 - query_user_record found record for user 1008 at 2025-07
+2026-07-22 20:49:41,299 - agent - INFO - middleware.py:24 - [tool monitor]工具query_user_record调用成功
+2026-07-22 20:49:41,302 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有11条消息。
+2026-07-22 20:49:41,303 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 用户ID: 1008
+特征: 100㎡三居 | 三口之家 | 大理石
+清洁效率: 覆盖率:85%\n餐桌区域漏扫:2次/天\n避障成功率:89%
+耗材: 主刷磨损:轻度+\n水箱加水:每日3次
+对比: 大理石地面清洁效果低于同类17%
+时间: 2025-07
+2026-07-22 20:49:42,560 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：query_knowledge_base
+2026-07-22 20:49:42,561 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '大理石地面清洁效果不佳'}
+2026-07-22 20:49:42,563 - agent - INFO - agent_tools.py:35 - Tool query_knowledge_base called with: 大理石地面清洁效果不佳...
+2026-07-22 20:49:42,564 - agent - INFO - rag_service.py:56 - RAG query: 大理石地面清洁效果不佳...
+2026-07-22 20:49:45,383 - agent - INFO - rag_service.py:59 - RAG response generated successfully
+2026-07-22 20:49:45,389 - agent - INFO - middleware.py:24 - [tool monitor]工具query_knowledge_base调用成功
+2026-07-22 20:49:45,391 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有13条消息。
+2026-07-22 20:49:45,392 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 针对大理石地面清洁效果不佳的问题，可参考以下措施：检查滤网是否过脏、吸力是否不足，并确认是否开启精扫模式；必要时清洗或更换滤网、调大吸力、开启精扫模式。此外，可在APP中设置“分区清扫”，针对大理石地面调整合适的吸力和拖地模式以优化清洁效果。
+2026-07-22 20:49:46,557 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：query_knowledge_base
+2026-07-22 20:49:46,557 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '主刷轻度磨损保养建议'}
+2026-07-22 20:49:46,559 - agent - INFO - agent_tools.py:35 - Tool query_knowledge_base called with: 主刷轻度磨损保养建议...
+2026-07-22 20:49:46,560 - agent - INFO - rag_service.py:56 - RAG query: 主刷轻度磨损保养建议...
+2026-07-22 20:50:11,326 - agent - INFO - rag_service.py:59 - RAG response generated successfully
+2026-07-22 20:50:11,327 - agent - INFO - middleware.py:24 - [tool monitor]工具query_knowledge_base调用成功
+2026-07-22 20:50:11,328 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有15条消息。
+2026-07-22 20:50:11,329 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 主刷出现轻度磨损时，建议根据使用情况定期更换：日常使用每3-6个月更换一次，宠物家庭每1-3个月更换一次；若主刷已磨损或变形，应立即更换。如因长期未维护导致轴承卡顿，可尝试滴专用润滑油，若无效则需更换主刷。

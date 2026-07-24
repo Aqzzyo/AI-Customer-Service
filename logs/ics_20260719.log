@@ -1,0 +1,40 @@
+2026-07-19 01:09:43,890 - agent - INFO - react_agent.py:73 - ReactAgent initialized successfully
+2026-07-19 01:09:43,895 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-07-19 01:09:43,895 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 给我生成我的使用报告
+2026-07-19 01:09:46,031 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_user_id
+2026-07-19 01:09:46,032 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-07-19 01:09:46,032 - agent - INFO - agent_tools.py:165 - Tool get_user_id called, returned: 1007
+2026-07-19 01:09:46,033 - agent - INFO - middleware.py:24 - [tool monitor]工具get_user_id调用成功
+2026-07-19 01:09:46,034 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-07-19 01:09:46,035 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 1007
+2026-07-19 01:10:08,545 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_current_month
+2026-07-19 01:10:08,545 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-07-19 01:10:08,546 - agent - INFO - agent_tools.py:180 - Tool get_current_month called, returned: 2025-10
+2026-07-19 01:10:08,546 - agent - INFO - middleware.py:24 - [tool monitor]工具get_current_month调用成功
+2026-07-19 01:10:08,548 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有5条消息。
+2026-07-19 01:10:08,548 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 2025-10
+2026-07-19 01:10:10,377 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：fill_context_for_report
+2026-07-19 01:10:10,378 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-07-19 01:10:10,379 - agent - INFO - middleware.py:24 - [tool monitor]工具fill_context_for_report调用成功
+2026-07-19 01:10:10,380 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有7条消息。
+2026-07-19 01:10:10,381 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | fill_context_for_report已调用
+2026-07-19 01:10:12,631 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：query_user_record
+2026-07-19 01:10:12,631 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'user_id': '1007', 'month': '2025-10'}
+2026-07-19 01:10:12,632 - agent - INFO - agent_tools.py:261 - Tool query_user_record called with user_id=1007, month=2025-10
+2026-07-19 01:10:12,634 - agent - INFO - agent_tools.py:287 - query_user_record found record for user 1007 at 2025-10
+2026-07-19 01:10:12,634 - agent - INFO - middleware.py:24 - [tool monitor]工具query_user_record调用成功
+2026-07-19 01:10:12,636 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有9条消息。
+2026-07-19 01:10:12,636 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 用户ID: 1007
+特征: 55㎡一居 | 独居 | 复合地板
+清洁效率: 覆盖率:91%\n日均清扫:37㎡\n沿边清扫无死角
+耗材: 滤网寿命:剩余60天\n尘盒清理:每5天
+对比: 清洁效率优于75%小户型用户
+时间: 2025-10
+2026-07-19 01:10:14,200 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：query_knowledge_base
+2026-07-19 01:10:14,201 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '扫地机器人滤网和尘盒保养建议'}
+2026-07-19 01:10:14,201 - agent - INFO - agent_tools.py:35 - Tool query_knowledge_base called with: 扫地机器人滤网和尘盒保养建议...
+2026-07-19 01:10:14,202 - agent - INFO - rag_service.py:56 - RAG query: 扫地机器人滤网和尘盒保养建议...
+2026-07-19 01:10:18,102 - agent - INFO - rag_service.py:59 - RAG response generated successfully
+2026-07-19 01:10:18,103 - agent - INFO - middleware.py:24 - [tool monitor]工具query_knowledge_base调用成功
+2026-07-19 01:10:18,104 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有11条消息。
+2026-07-19 01:10:18,105 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 尘盒建议普通家庭每2-3天清理一次，宠物家庭或大户型每天清理；每次清理后用干布擦拭内部，不可用水浸泡（防水尘盒除外）。滤网需与尘盒配套安装，不可缺失；可每月用清水冲洗，阴凉处晾干，不可暴晒，使用3-6个月后建议更换。若吸力下降，应检查尘盒、滤网及风道是否堵塞并及时清理。集尘款机器人需每日检查集尘通道是否堵塞。

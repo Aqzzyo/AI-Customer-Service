@@ -1,0 +1,5 @@
+2026-07-16 00:14:16,227 - agent - WARNING - file_handle.py:54 - No allowed files found in d:/github_xm/Intel_cus_service/data for extensions: ['.pdf']
+2026-07-16 00:14:43,508 - agent - WARNING - file_handle.py:54 - No allowed files found in D:\github_xm\Intel_cus_service\data for extensions: ['.pdf']
+2026-07-16 00:15:49,317 - agent - WARNING - file_handle.py:54 - No allowed files found in D:\github_xm\Intel_cus_service\data for extensions: ['.pdf']
+2026-07-16 00:17:07,461 - agent - WARNING - file_handle.py:54 - No allowed files found in D:\github_xm\Intel_cus_service\data for extensions: ['.pdf']
+2026-07-16 00:27:01,659 - agent - WARNING - file_handle.py:14 - LangChain not installed, document loader functions will not work

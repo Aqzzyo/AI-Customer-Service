@@ -1,0 +1,163 @@
+2026-07-17 20:34:30,738 - agent - INFO - vector_store.py:109 - Loading files from: D:\github_xm\Intel_cus_service\data
+2026-07-17 20:34:30,739 - agent - INFO - vector_store.py:110 - Allowed extensions: ['.txt', '.pdf']
+2026-07-17 20:34:30,741 - agent - INFO - vector_store.py:111 - Existing MD5 count: 0
+2026-07-17 20:34:30,746 - agent - INFO - vector_store.py:114 - Found 6 files
+2026-07-17 20:34:30,748 - agent - INFO - vector_store.py:121 - Using embedding model: DashScopeEmbeddings
+2026-07-17 20:34:30,751 - agent - INFO - vector_store.py:134 - Processing file: D:\github_xm\Intel_cus_service\data\扫地机器人100问.pdf
+2026-07-17 20:45:31,394 - agent - INFO - vector_store.py:109 - Loading files from: D:\github_xm\Intel_cus_service\data
+2026-07-17 20:45:31,395 - agent - INFO - vector_store.py:110 - Allowed extensions: ['.txt', '.pdf']
+2026-07-17 20:45:31,395 - agent - INFO - vector_store.py:111 - Existing MD5 count: 0
+2026-07-17 20:45:31,396 - agent - INFO - vector_store.py:114 - Found 6 files
+2026-07-17 20:45:31,397 - agent - INFO - vector_store.py:121 - Using embedding model: DashScopeEmbeddings
+2026-07-17 20:45:31,398 - agent - INFO - vector_store.py:134 - Processing file: D:\github_xm\Intel_cus_service\data\扫地机器人100问.pdf
+2026-07-17 20:45:31,906 - agent - INFO - vector_store.py:142 - Split into 33 chunks
+2026-07-17 20:45:33,950 - agent - INFO - vector_store.py:148 - Successfully stored file: D:\github_xm\Intel_cus_service\data\扫地机器人100问.pdf
+2026-07-17 20:45:33,950 - agent - INFO - vector_store.py:134 - Processing file: D:\github_xm\Intel_cus_service\data\扫地机器人100问2.txt
+2026-07-17 20:45:33,952 - agent - INFO - vector_store.py:142 - Split into 41 chunks
+2026-07-17 20:45:36,573 - agent - INFO - vector_store.py:148 - Successfully stored file: D:\github_xm\Intel_cus_service\data\扫地机器人100问2.txt
+2026-07-17 20:45:36,574 - agent - INFO - vector_store.py:134 - Processing file: D:\github_xm\Intel_cus_service\data\扫拖一体机器人100问.txt
+2026-07-17 20:45:36,575 - agent - INFO - vector_store.py:142 - Split into 51 chunks
+2026-07-17 20:45:39,949 - agent - INFO - vector_store.py:148 - Successfully stored file: D:\github_xm\Intel_cus_service\data\扫拖一体机器人100问.txt
+2026-07-17 20:45:39,949 - agent - INFO - vector_store.py:134 - Processing file: D:\github_xm\Intel_cus_service\data\故障排除.txt
+2026-07-17 20:45:39,952 - agent - INFO - vector_store.py:142 - Split into 100 chunks
+2026-07-17 20:45:45,167 - agent - INFO - vector_store.py:148 - Successfully stored file: D:\github_xm\Intel_cus_service\data\故障排除.txt
+2026-07-17 20:45:45,168 - agent - INFO - vector_store.py:134 - Processing file: D:\github_xm\Intel_cus_service\data\维护保养.txt
+2026-07-17 20:45:45,169 - agent - INFO - vector_store.py:142 - Split into 53 chunks
+2026-07-17 20:45:48,474 - agent - INFO - vector_store.py:148 - Successfully stored file: D:\github_xm\Intel_cus_service\data\维护保养.txt
+2026-07-17 20:45:48,474 - agent - INFO - vector_store.py:134 - Processing file: D:\github_xm\Intel_cus_service\data\选购指南.txt
+2026-07-17 20:45:48,476 - agent - INFO - vector_store.py:142 - Split into 48 chunks
+2026-07-17 20:45:51,353 - agent - INFO - vector_store.py:148 - Successfully stored file: D:\github_xm\Intel_cus_service\data\选购指南.txt
+2026-07-17 20:45:51,353 - agent - INFO - vector_store.py:150 - Processing complete. Processed: 6, Skipped: 0
+2026-07-17 20:46:17,466 - agent - INFO - vector_store.py:109 - Loading files from: D:\github_xm\Intel_cus_service\data
+2026-07-17 20:46:17,467 - agent - INFO - vector_store.py:110 - Allowed extensions: ['.txt', '.pdf']
+2026-07-17 20:46:17,467 - agent - INFO - vector_store.py:111 - Existing MD5 count: 6
+2026-07-17 20:46:17,468 - agent - INFO - vector_store.py:114 - Found 6 files
+2026-07-17 20:46:17,469 - agent - INFO - vector_store.py:121 - Using embedding model: DashScopeEmbeddings
+2026-07-17 20:46:17,470 - agent - INFO - vector_store.py:130 - Skipping duplicate file: D:\github_xm\Intel_cus_service\data\扫地机器人100问.pdf
+2026-07-17 20:46:17,470 - agent - INFO - vector_store.py:130 - Skipping duplicate file: D:\github_xm\Intel_cus_service\data\扫地机器人100问2.txt
+2026-07-17 20:46:17,471 - agent - INFO - vector_store.py:130 - Skipping duplicate file: D:\github_xm\Intel_cus_service\data\扫拖一体机器人100问.txt
+2026-07-17 20:46:17,472 - agent - INFO - vector_store.py:130 - Skipping duplicate file: D:\github_xm\Intel_cus_service\data\故障排除.txt
+2026-07-17 20:46:17,473 - agent - INFO - vector_store.py:130 - Skipping duplicate file: D:\github_xm\Intel_cus_service\data\维护保养.txt
+2026-07-17 20:46:17,474 - agent - INFO - vector_store.py:130 - Skipping duplicate file: D:\github_xm\Intel_cus_service\data\选购指南.txt
+2026-07-17 20:46:17,474 - agent - INFO - vector_store.py:150 - Processing complete. Processed: 0, Skipped: 6
+2026-07-17 20:46:40,039 - agent - INFO - vector_store.py:109 - Loading files from: D:\github_xm\Intel_cus_service\data
+2026-07-17 20:46:40,039 - agent - INFO - vector_store.py:110 - Allowed extensions: ['.txt', '.pdf']
+2026-07-17 20:46:40,039 - agent - INFO - vector_store.py:111 - Existing MD5 count: 6
+2026-07-17 20:46:40,040 - agent - INFO - vector_store.py:114 - Found 6 files
+2026-07-17 20:46:40,041 - agent - INFO - vector_store.py:121 - Using embedding model: DashScopeEmbeddings
+2026-07-17 20:46:40,041 - agent - INFO - vector_store.py:130 - Skipping duplicate file: D:\github_xm\Intel_cus_service\data\扫地机器人100问.pdf
+2026-07-17 20:46:40,042 - agent - INFO - vector_store.py:130 - Skipping duplicate file: D:\github_xm\Intel_cus_service\data\扫地机器人100问2.txt
+2026-07-17 20:46:40,042 - agent - INFO - vector_store.py:130 - Skipping duplicate file: D:\github_xm\Intel_cus_service\data\扫拖一体机器人100问.txt
+2026-07-17 20:46:40,044 - agent - INFO - vector_store.py:130 - Skipping duplicate file: D:\github_xm\Intel_cus_service\data\故障排除.txt
+2026-07-17 20:46:40,044 - agent - INFO - vector_store.py:130 - Skipping duplicate file: D:\github_xm\Intel_cus_service\data\维护保养.txt
+2026-07-17 20:46:40,045 - agent - INFO - vector_store.py:130 - Skipping duplicate file: D:\github_xm\Intel_cus_service\data\选购指南.txt
+2026-07-17 20:46:40,045 - agent - INFO - vector_store.py:150 - Processing complete. Processed: 0, Skipped: 6
+2026-07-17 20:55:13,491 - agent - INFO - vector_store.py:126 - Loading files from: D:\github_xm\Intel_cus_service\data
+2026-07-17 20:55:13,492 - agent - INFO - vector_store.py:127 - Allowed extensions: ['.txt', '.pdf']
+2026-07-17 20:55:13,492 - agent - INFO - vector_store.py:128 - Existing MD5 count: 6
+2026-07-17 20:55:13,493 - agent - INFO - vector_store.py:131 - Found 6 files
+2026-07-17 20:55:13,493 - agent - INFO - vector_store.py:138 - Using embedding model: DashScopeEmbeddings
+2026-07-17 20:55:13,494 - agent - INFO - vector_store.py:147 - Skipping duplicate file: D:\github_xm\Intel_cus_service\data\扫地机器人100问.pdf
+2026-07-17 20:55:13,494 - agent - INFO - vector_store.py:147 - Skipping duplicate file: D:\github_xm\Intel_cus_service\data\扫地机器人100问2.txt
+2026-07-17 20:55:13,494 - agent - INFO - vector_store.py:147 - Skipping duplicate file: D:\github_xm\Intel_cus_service\data\扫拖一体机器人100问.txt
+2026-07-17 20:55:13,496 - agent - INFO - vector_store.py:147 - Skipping duplicate file: D:\github_xm\Intel_cus_service\data\故障排除.txt
+2026-07-17 20:55:13,497 - agent - INFO - vector_store.py:147 - Skipping duplicate file: D:\github_xm\Intel_cus_service\data\维护保养.txt
+2026-07-17 20:55:13,497 - agent - INFO - vector_store.py:147 - Skipping duplicate file: D:\github_xm\Intel_cus_service\data\选购指南.txt
+2026-07-17 20:55:13,498 - agent - INFO - vector_store.py:167 - Processing complete. Processed: 0, Skipped: 6
+2026-07-17 20:55:13,498 - agent - INFO - vector_store.py:115 - Retrieving documents for query: 迷路...
+2026-07-17 20:55:13,920 - agent - INFO - vector_store.py:117 - Found 3 relevant documents
+2026-07-17 20:57:09,320 - agent - INFO - vector_store.py:109 - Loading files from: D:\github_xm\Intel_cus_service\data
+2026-07-17 20:57:09,322 - agent - INFO - vector_store.py:110 - Allowed extensions: ['.txt', '.pdf']
+2026-07-17 20:57:09,322 - agent - INFO - vector_store.py:111 - Existing MD5 count: 6
+2026-07-17 20:57:09,323 - agent - INFO - vector_store.py:114 - Found 6 files
+2026-07-17 20:57:09,324 - agent - INFO - vector_store.py:121 - Using embedding model: DashScopeEmbeddings
+2026-07-17 20:57:09,324 - agent - INFO - vector_store.py:130 - Skipping duplicate file: D:\github_xm\Intel_cus_service\data\扫地机器人100问.pdf
+2026-07-17 20:57:09,326 - agent - INFO - vector_store.py:130 - Skipping duplicate file: D:\github_xm\Intel_cus_service\data\扫地机器人100问2.txt
+2026-07-17 20:57:09,327 - agent - INFO - vector_store.py:130 - Skipping duplicate file: D:\github_xm\Intel_cus_service\data\扫拖一体机器人100问.txt
+2026-07-17 20:57:09,328 - agent - INFO - vector_store.py:130 - Skipping duplicate file: D:\github_xm\Intel_cus_service\data\故障排除.txt
+2026-07-17 20:57:09,328 - agent - INFO - vector_store.py:130 - Skipping duplicate file: D:\github_xm\Intel_cus_service\data\维护保养.txt
+2026-07-17 20:57:09,328 - agent - INFO - vector_store.py:130 - Skipping duplicate file: D:\github_xm\Intel_cus_service\data\选购指南.txt
+2026-07-17 20:57:09,329 - agent - INFO - vector_store.py:150 - Processing complete. Processed: 0, Skipped: 6
+2026-07-17 20:58:38,120 - agent - INFO - vector_store.py:127 - Loading files from: D:\github_xm\Intel_cus_service\data
+2026-07-17 20:58:38,120 - agent - INFO - vector_store.py:128 - Allowed extensions: ['.txt', '.pdf']
+2026-07-17 20:58:38,120 - agent - INFO - vector_store.py:129 - Existing MD5 count: 6
+2026-07-17 20:58:38,121 - agent - INFO - vector_store.py:132 - Found 6 files
+2026-07-17 20:58:38,122 - agent - INFO - vector_store.py:139 - Using embedding model: DashScopeEmbeddings
+2026-07-17 20:58:38,124 - agent - INFO - vector_store.py:148 - Skipping duplicate file: D:\github_xm\Intel_cus_service\data\扫地机器人100问.pdf
+2026-07-17 20:58:38,124 - agent - INFO - vector_store.py:148 - Skipping duplicate file: D:\github_xm\Intel_cus_service\data\扫地机器人100问2.txt
+2026-07-17 20:58:38,124 - agent - INFO - vector_store.py:148 - Skipping duplicate file: D:\github_xm\Intel_cus_service\data\扫拖一体机器人100问.txt
+2026-07-17 20:58:38,126 - agent - INFO - vector_store.py:148 - Skipping duplicate file: D:\github_xm\Intel_cus_service\data\故障排除.txt
+2026-07-17 20:58:38,126 - agent - INFO - vector_store.py:148 - Skipping duplicate file: D:\github_xm\Intel_cus_service\data\维护保养.txt
+2026-07-17 20:58:38,127 - agent - INFO - vector_store.py:148 - Skipping duplicate file: D:\github_xm\Intel_cus_service\data\选购指南.txt
+2026-07-17 20:58:38,127 - agent - INFO - vector_store.py:168 - Processing complete. Processed: 0, Skipped: 6
+2026-07-17 20:58:38,127 - agent - INFO - vector_store.py:115 - Retrieving documents for query: 精铁消耗...
+2026-07-17 20:58:38,631 - agent - INFO - vector_store.py:117 - Found 3 relevant documents
+2026-07-17 21:21:07,205 - agent - INFO - vector_store.py:127 - Loading files from: D:\github_xm\Intel_cus_service\data
+2026-07-17 21:21:07,205 - agent - INFO - vector_store.py:128 - Allowed extensions: ['.txt', '.pdf']
+2026-07-17 21:21:07,206 - agent - INFO - vector_store.py:129 - Existing MD5 count: 6
+2026-07-17 21:21:07,207 - agent - INFO - vector_store.py:132 - Found 6 files
+2026-07-17 21:21:07,207 - agent - INFO - vector_store.py:139 - Using embedding model: DashScopeEmbeddings
+2026-07-17 21:21:07,207 - agent - INFO - vector_store.py:148 - Skipping duplicate file: D:\github_xm\Intel_cus_service\data\扫地机器人100问.pdf
+2026-07-17 21:21:07,208 - agent - INFO - vector_store.py:148 - Skipping duplicate file: D:\github_xm\Intel_cus_service\data\扫地机器人100问2.txt
+2026-07-17 21:21:07,209 - agent - INFO - vector_store.py:148 - Skipping duplicate file: D:\github_xm\Intel_cus_service\data\扫拖一体机器人100问.txt
+2026-07-17 21:21:07,209 - agent - INFO - vector_store.py:148 - Skipping duplicate file: D:\github_xm\Intel_cus_service\data\故障排除.txt
+2026-07-17 21:21:07,210 - agent - INFO - vector_store.py:148 - Skipping duplicate file: D:\github_xm\Intel_cus_service\data\维护保养.txt
+2026-07-17 21:21:07,211 - agent - INFO - vector_store.py:148 - Skipping duplicate file: D:\github_xm\Intel_cus_service\data\选购指南.txt
+2026-07-17 21:21:07,211 - agent - INFO - vector_store.py:168 - Processing complete. Processed: 0, Skipped: 6
+2026-07-17 21:21:07,212 - agent - INFO - vector_store.py:115 - Retrieving documents for query: 精铁消耗...
+2026-07-17 21:21:07,691 - agent - INFO - vector_store.py:117 - Found 3 relevant documents
+2026-07-17 21:21:14,142 - agent - INFO - rag_service.py:52 - RAG query: 精铁消耗...
+2026-07-17 21:21:15,412 - agent - INFO - rag_service.py:55 - RAG response generated successfully
+2026-07-17 21:21:55,517 - agent - INFO - rag_service.py:52 - RAG query: 小户型适合什么扫地机器人...
+2026-07-17 21:21:57,422 - agent - INFO - rag_service.py:55 - RAG response generated successfully
+2026-07-17 21:23:04,174 - agent - INFO - vector_store.py:115 - Retrieving documents for query: 小户型适合什么扫地机器人...
+2026-07-17 21:23:05,176 - agent - INFO - vector_store.py:117 - Found 3 relevant documents
+2026-07-17 21:23:05,177 - agent - INFO - rag_service.py:52 - RAG query: 小户型适合什么扫地机器人...
+2026-07-17 21:23:07,118 - agent - INFO - rag_service.py:55 - RAG response generated successfully
+2026-07-17 21:26:05,354 - agent - INFO - vector_store.py:115 - Retrieving documents for query: 小户型适合什么扫地机器人...
+2026-07-17 21:26:05,875 - agent - INFO - vector_store.py:117 - Found 3 relevant documents
+2026-07-17 21:26:05,889 - agent - INFO - rag_service.py:57 - RAG query: 小户型适合什么扫地机器人...
+2026-07-17 21:26:07,787 - agent - INFO - rag_service.py:60 - RAG response generated successfully
+2026-07-17 21:28:17,274 - agent - INFO - vector_store.py:115 - Retrieving documents for query: 小户型适合什么扫地机器人...
+2026-07-17 21:28:17,700 - agent - INFO - vector_store.py:117 - Found 3 relevant documents
+2026-07-17 21:28:17,713 - agent - INFO - rag_service.py:57 - RAG query: 小户型适合什么扫地机器人...
+2026-07-17 21:28:19,372 - agent - INFO - rag_service.py:60 - RAG response generated successfully
+2026-07-17 21:32:16,029 - agent - INFO - vector_store.py:115 - Retrieving documents for query: 小户型适合什么扫地机器人...
+2026-07-17 21:32:16,494 - agent - INFO - vector_store.py:117 - Found 3 relevant documents
+2026-07-17 21:32:16,509 - agent - INFO - rag_service.py:56 - RAG query: 小户型适合什么扫地机器人...
+2026-07-17 21:32:19,168 - agent - INFO - rag_service.py:59 - RAG response generated successfully
+2026-07-17 21:32:52,152 - agent - INFO - vector_store.py:115 - Retrieving documents for query: 小户型适合什么扫地机器人...
+2026-07-17 21:32:52,617 - agent - INFO - vector_store.py:117 - Found 3 relevant documents
+2026-07-17 21:32:52,622 - agent - INFO - rag_service.py:56 - RAG query: 小户型适合什么扫地机器人...
+2026-07-17 21:32:54,476 - agent - INFO - rag_service.py:59 - RAG response generated successfully
+2026-07-17 21:33:21,049 - agent - INFO - vector_store.py:115 - Retrieving documents for query: 小户型适合什么扫地机器人...
+2026-07-17 21:33:21,455 - agent - INFO - vector_store.py:117 - Found 3 relevant documents
+2026-07-17 21:33:21,464 - agent - INFO - rag_service.py:56 - RAG query: 小户型适合什么扫地机器人...
+2026-07-17 21:33:23,879 - agent - INFO - rag_service.py:59 - RAG response generated successfully
+2026-07-17 22:23:14,228 - agent - INFO - agent_tools.py:36 - Tool query_knowledge_base called with: 小户型适合什么扫地机器人...
+2026-07-17 22:23:14,229 - agent - INFO - rag_service.py:56 - RAG query: 小户型适合什么扫地机器人...
+2026-07-17 22:23:16,786 - agent - INFO - rag_service.py:59 - RAG response generated successfully
+2026-07-17 22:23:16,786 - agent - INFO - agent_tools.py:56 - Tool get_weather called with: 北京
+2026-07-17 22:23:17,056 - agent - INFO - agent_tools.py:56 - Tool get_weather called with: 上海
+2026-07-17 22:26:17,518 - agent - INFO - agent_tools.py:36 - Tool query_knowledge_base called with: 小户型适合什么扫地机器人...
+2026-07-17 22:26:17,520 - agent - INFO - rag_service.py:56 - RAG query: 小户型适合什么扫地机器人...
+2026-07-17 22:26:19,981 - agent - INFO - rag_service.py:59 - RAG response generated successfully
+2026-07-17 22:26:19,982 - agent - INFO - agent_tools.py:56 - Tool get_weather called with: 北京
+2026-07-17 22:26:20,208 - agent - INFO - agent_tools.py:56 - Tool get_weather called with: 110101
+2026-07-17 22:27:56,904 - agent - INFO - agent_tools.py:36 - Tool query_knowledge_base called with: 小户型适合什么扫地机器人...
+2026-07-17 22:27:56,904 - agent - INFO - rag_service.py:56 - RAG query: 小户型适合什么扫地机器人...
+2026-07-17 22:27:58,986 - agent - INFO - rag_service.py:59 - RAG response generated successfully
+2026-07-17 22:27:58,987 - agent - INFO - agent_tools.py:56 - Tool get_weather called with: 北京
+2026-07-17 22:27:59,223 - agent - INFO - agent_tools.py:56 - Tool get_weather called with: 110101
+2026-07-17 22:28:57,435 - agent - INFO - agent_tools.py:56 - Tool get_weather called with: 北京
+2026-07-17 22:29:43,185 - agent - INFO - agent_tools.py:56 - Tool get_weather called with: 110101
+2026-07-17 22:30:24,234 - agent - INFO - agent_tools.py:56 - Tool get_weather called with: 110101
+2026-07-17 22:32:17,112 - agent - INFO - agent_tools.py:56 - Tool get_weather called with: 110000
+2026-07-17 22:32:30,123 - agent - INFO - agent_tools.py:56 - Tool get_weather called with: 110000
+2026-07-17 22:32:43,085 - agent - INFO - agent_tools.py:56 - Tool get_weather called with: 110000
+2026-07-17 22:41:53,194 - agent - INFO - agent_tools.py:56 - Tool get_weather called with: 110000
+2026-07-17 22:41:53,425 - agent - INFO - agent_tools.py:74 - AMAP API response: {'status': '1', 'count': '1', 'info': 'OK', 'infocode': '10000', 'forecasts': [{'city': '北京市', 'adcode': '110000', 'province': '北京', 'reporttime': '2026-07-17 22:37:23', 'casts': [{'date': '2026-07-17', 'week': '5', 'dayweather': '晴', 'nightweather': '阴', 'daytemp': '31', 'nighttemp': '21', 'daywind': '南', 'nightwind': '南', 'daypower': '1-3', 'nightpower': '1-3', 'daytemp_float': '31.0', 'nighttemp_float': '21.0'}, {'date': '2026-07-18', 'week': '6', 'dayweather': '雷阵雨', 'nightweather': '雷阵雨', 'daytemp': '31', 'nighttemp': '22', 'daywind': '南', 'nightwind': '南', 'daypower': '1-3', 'nightpower': '1-3', 'daytemp_float': '31.0', 'nighttemp_float': '22.0'}, {'date': '2026-07-19', 'week': '7', 'dayweather': '多云', 'nightweather': '雷阵雨', 'daytemp': '32', 'nighttemp': '22', 'daywind': '东', 'nightwind': '东', 'daypower': '1-3', 'nightpower': '1-3', 'daytemp_float': '32.0', 'nighttemp_float': '22.0'}, {'date': '2026-07-20', 'week': '1', 'dayweather': '雷阵雨', 'nightweather': '雷阵雨', 'daytemp': '32', 'nighttemp': '22', 'daywind': '西南', 'nightwind': '西南', 'daypower': '1-3', 'nightpower': '1-3', 'daytemp_float': '32.0', 'nighttemp_float': '22.0'}]}]}
+2026-07-17 22:41:53,425 - agent - WARNING - agent_tools.py:86 - lives is empty, available keys: ['status', 'count', 'info', 'infocode', 'forecasts']
+2026-07-17 22:43:16,502 - agent - INFO - agent_tools.py:56 - Tool get_weather called with: 110000
+2026-07-17 22:48:31,586 - agent - INFO - agent_tools.py:56 - Tool get_weather called with: 北京
+2026-07-17 22:48:41,383 - agent - INFO - agent_tools.py:56 - Tool get_weather called with: 上海
